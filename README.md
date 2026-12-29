@@ -1,0 +1,27 @@
+# УАЗ-330365 «Головастик» в 3D
+
+[**Открыть модель**](https://superyarik.github.io/golovastik/) · [С тентом](https://superyarik.github.io/golovastik/?roof=tilt&color=green) · [На разгрузке](https://superyarik.github.io/golovastik/?roof=arch&left=180&right=180&tail=180#platform) · [Габариты](https://superyarik.github.io/golovastik/?measure=left) · [Галерея без WebGL](https://superyarik.github.io/golovastik/?gallery)
+
+[![Двухместный бортовой УАЗ, вид со стороны водителя](docs/cover.jpg)](https://superyarik.github.io/golovastik/)
+
+Двухместный грузовик семейства СГР с базой 2 550 мм, стальными колёсами, металлическими бортами и фанерным настилом. Внутренние размеры платформы составляют 2 690 × 1 870 × 400 мм. За размерную основу взят [чертёж УАЗ-330365 при полной массе, рис. 1.11](https://www.uaz.ru/data/uploads/uaz/originals/manual-sgr-okt-2024.pdf#page=15).
+
+## Как осмотреть машину
+
+Потяните за модель, чтобы повернуть её. Колёсико мыши и жест двумя пальцами меняют масштаб. Нажмите на дверь, борт, переднее колесо или руль в салоне. На телефоне точные углы доступны в **Настройках**. Кнопка **Узлы** открывает 19 дополнительных ракурсов.
+
+* [Вид с места водителя](https://superyarik.github.io/golovastik/#cockpit), [петля двери](https://superyarik.github.io/golovastik/?doorL=38#hinge) и [ширина с открытыми дверями](https://superyarik.github.io/golovastik/?measure=spread).
+* [Каркас](https://superyarik.github.io/golovastik/?roof=rack#platform), [стойка](https://superyarik.github.io/golovastik/#sidestand), [шнуровка](https://superyarik.github.io/golovastik/#canopy) и [разгрузка сзади](https://superyarik.github.io/golovastik/#cargo).
+* [Рулевые тяги](https://superyarik.github.io/golovastik/?steer=26#steering), [поворотный кулак](https://superyarik.github.io/golovastik/?steer=-13#knuckle), [днище](https://superyarik.github.io/golovastik/#bottom) и [задние фонари](https://superyarik.github.io/golovastik/#backframe).
+
+При опускании бокового борта съёмные дуги и тент снимаются, передняя дуга остаётся. Задний борт можно опускать под тентом с открытым пологом. Подъём края ткани изображает действие человека. Колёса, тяги, сошка и руль двигаются вместе. Подвеска показана в одном положении.
+
+## По каким материалам построена модель
+
+Габариты и особенности комплектации сверены с [руководством УАЗ 2024 года](https://www.uaz.ru/data/uploads/uaz/originals/manual-sgr-okt-2024.pdf). Для устройства платформы использованы [заводской каталог, рис. 155–162](https://www.uazcomplect.ru/upload/directory/catalog_buhanka_2001.pdf#page=334), [каталог 33036](https://scorpion-car.ru/catalog/uaz/33036-37694) и [фотографии настоящих грузовиков](https://redux-vehicles.eu/en/gallery/vehicles/uaz/uaz-3303-dropside-truck). Для шасси также использованы [каталог карданных валов УАЗ](https://www.uaz.ru/uploads/docs/parts-and-accessories/shafts-catalog.pdf#page=18) и [каталог рессор ОМК](https://www.springer-parts.com/OMK_Springs_catalog%202025_EN%20web.pdf#page=219).
+
+Фотографии и каталоги охватывают несколько лет выпуска. Выбрана компоновка с одним левым баком и мостами «Спайсер». Профили панелей, положение отдельных узлов под платформой и углы открывания восстановлены приблизительно. Часть скрытого крепежа и внутренних приводов отсутствует. Наклон осей шкворней упрощён. Это независимая визуальная реконструкция для осмотра. Для ремонта и изготовления деталей нужны заводские документы.
+
+Для интерактивного просмотра требуется современный браузер с WebGL 2. Сайт загружает около 17 МБ. При отсутствии WebGL доступна галерея из 28 изображений этой же модели. [Лицензии используемых библиотек](docs/licenses.txt).
+
+[Другие автомобили семейства СГР в 3D](https://superyarik.github.io/bukhanka/)
